@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lina · Three small discoveries · Ahmed Taher</title>
+<meta name="description" content="Stylized character and AI image work by Ahmed Taher: one fictional child across three scenes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1B1F3B;--paper:#FBF6EE;--card:#FFFDF9;--line:#E8DCCB;--gold:#E0A23B;--terra:#C8553D;--muted:#6E6B7B;--blush:#F3D9C8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:600;letter-spacing:-.01em}
+a{color:var(--terra)}
+.hero{background:radial-gradient(1200px 500px at 72% 115%,rgba(255,214,150,.8),transparent 60%),linear-gradient(180deg,#262C5C 0%,#4A3E6E 40%,#B4697A 75%,#E79A72 100%);color:var(--paper);padding:88px 24px 120px;text-align:center}
+.hero .k{font:600 12px Inter;letter-spacing:.2em;text-transform:uppercase;color:#F8E7C4}
+.hero h1{font-size:clamp(36px,6vw,64px);line-height:1.05;margin:14px auto 14px;max-width:780px}
+.hero p{max-width:620px;margin:0 auto;color:#F3D9C8}
+main{max-width:1080px;margin:-70px auto 0;padding:0 20px 60px}
+.piece{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;margin-bottom:34px;box-shadow:0 20px 50px -30px rgba(27,31,59,.45);scroll-margin-top:20px}
+.piece img{display:block;width:100%;height:auto}
+.body{padding:22px 26px 26px;display:grid;grid-template-columns:1.2fr 1fr;gap:26px}
+.body h2{font-size:30px;margin-bottom:6px}
+.tag{font:600 12px Inter;letter-spacing:.14em;text-transform:uppercase;color:var(--terra);margin-bottom:6px}
+.facts div{display:flex;gap:12px;border-bottom:1px dashed var(--line);padding:6px 0;font-size:14px}
+.facts b{min-width:104px;font-weight:600}
+.layers{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:0 26px 26px}
+.layers figure{border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.layers img{background-color:#efe7da;background-image:linear-gradient(45deg,#e2d8c8 25%,transparent 25%),linear-gradient(-45deg,#e2d8c8 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#e2d8c8 75%),linear-gradient(-45deg,transparent 75%,#e2d8c8 75%);background-size:16px 16px;background-position:0 0,0 8px,8px -8px,-8px 0}
+.layers figcaption{font:600 13px Inter;padding:8px 10px}
+.proof{padding:0 26px 26px}.proof img{border-radius:12px}
+.note{text-align:center;color:var(--muted);font-size:14px;max-width:640px;margin:10px auto 0}
+@media(max-width:760px){.body{grid-template-columns:1fr}.layers{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="k">Stylized character &amp; AI image work · Ahmed Taher</div>
+  <h1>Lina · three small discoveries</h1>
+  <p>One fully fictional child carried across three scenes, to show a consistent identity across pose and light, and a clean layered composition.</p>
+</header>
+<main>
+  <section class="piece" id="slow-visitor">
+    <img src="img/A-Slow-Visitor.jpg" alt="A fictional curly-haired girl in overalls leans toward a snail on a clay pot in a golden-hour garden" width="1500" height="1000">
+    <div class="body">
+      <div><div class="tag">Piece A · identity master</div><h2>Slow Visitor</h2>
+      <p>Golden-hour vegetable garden. Lina leans in at eye level with a snail on a clay pot. Low camera, shallow focus, warm rim light.</p></div>
+      <div class="facts"><div><b>Generation</b><span>OpenAI image generation, 1 render</span></div><div><b>Finishing</b><span>ImageMagick: local brightness and saturation balance</span></div><div><b>Role</b><span>Identity reference for the character</span></div></div>
+    </div>
+  </section>
+
+  <section class="piece" id="rain-reader">
+    <img src="img/B-Rain-Reader.jpg" alt="The same fictional girl hugs a cushion on a window seat, watching rain on the glass in the evening" width="1500" height="1000">
+    <div class="body">
+      <div><div class="tag">Piece B · same child, new light</div><h2>Rain Reader</h2>
+      <p>Evening window seat. Lina hugs a cushion and follows a raindrop down the glass: cool window light against a tungsten lamp.</p></div>
+      <div class="facts"><div><b>Consistency</b><span>Conditioned on Piece A to hold identity</span></div><div><b>Generation</b><span>2 renders; the first was rejected for an ambiguous wrist silhouette</span></div><div><b>Finishing</b><span>ImageMagick: lamp-area balance</span></div></div>
+    </div>
+    <div class="proof"><img src="img/AB-side-by-side.jpg" alt="Pieces A and B side by side showing the same character" width="1600" height="533"></div>
+  </section>
+
+  <section class="piece" id="paper-tide">
+    <img src="img/C-Paper-Tide.jpg" alt="The fictional girl looks up at a paper crescent moon, with paper waves in the foreground" width="1500" height="1000">
+    <div class="body">
+      <div><div class="tag">Piece C · layered composition</div><h2>Paper Tide</h2>
+      <p>A paper-theatre moonrise built in three registered layers: background plate, transparent character, and a front plate of paper waves that crosses her arms.</p></div>
+      <div class="facts"><div><b>Generation</b><span>Background + transparent portrait, conditioned on A</span></div><div><b>Front plate</b><span>Custom vector waves (SVG, Inkscape)</span></div><div><b>Assembly</b><span>ImageMagick, 3072 × 2048 layers</span></div></div>
+    </div>
+    <div class="layers">
+      <figure><img src="img/layer-01-back.png" alt="Background plate"><figcaption>1 · Background plate</figcaption></figure>
+      <figure><img src="img/layer-02-Lina.png" alt="Transparent character layer"><figcaption>2 · Character (transparent)</figcaption></figure>
+      <figure><img src="img/layer-03-front.png" alt="Front plate with paper waves"><figcaption>3 · Front plate</figcaption></figure>
+    </div>
+  </section>
+
+  <p class="note">Tools: OpenAI image generation (ChatGPT), ImageMagick, Inkscape. Made in 2026 for a job application. All characters are fictional; no real person or child was used as input.<br><a href="https://agharib.me">agharib.me</a></p>
+</main>
+</body>
+</html>
